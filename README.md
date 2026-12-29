@@ -34,6 +34,10 @@ data        PostgreSQL · MySQL · Supabase
 tools       Git · Linux · Figma · Notion
 ```
 
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,nodejs,rust,linux&theme=dark" alt="TypeScript, React, Next.js, Node.js, Rust, Linux" height="36" />
+</p>
+
 ### `$ cat experience.txt`
 
 ```text
@@ -58,6 +62,16 @@ github      https://github.com/ayushbin07
 linkedin    https://www.linkedin.com/in/ayushbin07/
 email       ayushbin.07@gmail.com
 ```
+
+<p>
+  <a href="https://ayushbin.com.np"><img src="https://cdn.simpleicons.org/googlechrome/ffffff" alt="Portfolio" height="22" /></a>
+  &nbsp;
+  <a href="https://github.com/ayushbin07"><img src="https://cdn.simpleicons.org/github/ffffff" alt="GitHub" height="22" /></a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/ayushbin07/"><img src="https://cdn.simpleicons.org/linkedin/ffffff" alt="LinkedIn" height="22" /></a>
+  &nbsp;
+  <a href="mailto:ayushbin.07@gmail.com"><img src="https://cdn.simpleicons.org/gmail/ffffff" alt="Email" height="22" /></a>
+</p>
 
 ```bash
 $ exit

@@ -13,7 +13,7 @@ Node.js APIs and real data behind them.
 Linux on the desk, terminal open.
 ```
 
-### <img src="https://cdn.jsdelivr.net/npm/lucide-static@latest/icons/folder-git-2.svg" alt="projects" height="18" /> `$ ls projects/`
+### <picture><source media="(prefers-color-scheme: dark)" srcset="assets/folder-git-2.svg" /><img src="https://cdn.jsdelivr.net/npm/lucide-static@latest/icons/folder-git-2.svg" alt="projects" height="18" /></picture> `$ ls projects/`
 
 ```text
 cineRoom   room-surround audio for Linux. Laptop front, soundbar rear.
@@ -24,7 +24,7 @@ Vimars     product build in progress.
 - [cineRoom](https://github.com/ayushbin07/cineRoom)
 - [Samaj](https://github.com/ayushbin07/Samaj)
 
-### <img src="https://cdn.jsdelivr.net/npm/lucide-static@latest/icons/layers.svg" alt="stack" height="18" /> `$ cat stack.txt`
+### <picture><source media="(prefers-color-scheme: dark)" srcset="assets/layers.svg" /><img src="https://cdn.jsdelivr.net/npm/lucide-static@latest/icons/layers.svg" alt="stack" height="18" /></picture> `$ cat stack.txt`
 
 ```text
 languages   TypeScript · JavaScript · Java · Python
@@ -35,17 +35,17 @@ tools       Git · Linux · Figma · Notion
 ```
 
 <p>
-  <img src="https://cdn.jsdelivr.net/npm/lucide-static@latest/icons/code-2.svg" alt="code" height="20" /> TypeScript · React · Next.js · Node.js · Rust · Linux
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/code-2.svg" /><img src="https://cdn.jsdelivr.net/npm/lucide-static@latest/icons/code-2.svg" alt="code" height="20" /></picture> TypeScript · React · Next.js · Node.js · Rust · Linux
 </p>
 
-### <img src="https://cdn.jsdelivr.net/npm/lucide-static@latest/icons/briefcase.svg" alt="experience" height="18" /> `$ cat experience.txt`
+### <picture><source media="(prefers-color-scheme: dark)" srcset="assets/briefcase.svg" /><img src="https://cdn.jsdelivr.net/npm/lucide-static@latest/icons/briefcase.svg" alt="experience" height="18" /></picture> `$ cat experience.txt`
 
 ```text
 Frontend Developer Intern, Kathmandu Metropolitan City
 Next.js dashboards, Tailwind CSS, REST API data views.
 ```
 
-### <img src="https://cdn.jsdelivr.net/npm/lucide-static@latest/icons/rocket.svg" alt="now" height="18" /> `$ cat now.txt`
+### <picture><source media="(prefers-color-scheme: dark)" srcset="assets/rocket.svg" /><img src="https://cdn.jsdelivr.net/npm/lucide-static@latest/icons/rocket.svg" alt="now" height="18" /></picture> `$ cat now.txt`
 
 ```text
 - TypeScript prep, deepening type-safe full-stack work
@@ -54,7 +54,7 @@ Next.js dashboards, Tailwind CSS, REST API data views.
 - Open source, small real contributions
 ```
 
-### <img src="https://cdn.jsdelivr.net/npm/lucide-static@latest/icons/mail.svg" alt="contact" height="18" /> `$ cat contact.txt`
+### <picture><source media="(prefers-color-scheme: dark)" srcset="assets/mail.svg" /><img src="https://cdn.jsdelivr.net/npm/lucide-static@latest/icons/mail.svg" alt="contact" height="18" /></picture> `$ cat contact.txt`
 
 ```text
 portfolio   https://ayushbin.com.np
@@ -64,13 +64,13 @@ email       ayushbin.07@gmail.com
 ```
 
 <p>
-  <a href="https://ayushbin.com.np"><img src="https://cdn.jsdelivr.net/npm/lucide-static@latest/icons/globe.svg" alt="Portfolio" height="20" /></a>
+  <a href="https://ayushbin.com.np"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/globe.svg" /><img src="https://cdn.jsdelivr.net/npm/lucide-static@latest/icons/globe.svg" alt="Portfolio" height="20" /></picture></a>
   &nbsp;
-  <a href="https://github.com/ayushbin07"><img src="https://cdn.jsdelivr.net/npm/lucide-static@latest/icons/github.svg" alt="GitHub" height="20" /></a>
+  <a href="https://github.com/ayushbin07"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/github.svg" /><img src="https://cdn.jsdelivr.net/npm/lucide-static@latest/icons/github.svg" alt="GitHub" height="20" /></picture></a>
   &nbsp;
-  <a href="https://www.linkedin.com/in/ayushbin07/"><img src="https://cdn.jsdelivr.net/npm/lucide-static@latest/icons/linkedin.svg" alt="LinkedIn" height="20" /></a>
+  <a href="https://www.linkedin.com/in/ayushbin07/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/linkedin.svg" /><img src="https://cdn.jsdelivr.net/npm/lucide-static@latest/icons/linkedin.svg" alt="LinkedIn" height="20" /></picture></a>
   &nbsp;
-  <a href="mailto:ayushbin.07@gmail.com"><img src="https://cdn.jsdelivr.net/npm/lucide-static@latest/icons/mail.svg" alt="Email" height="20" /></a>
+  <a href="mailto:ayushbin.07@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mail.svg" /><img src="https://cdn.jsdelivr.net/npm/lucide-static@latest/icons/mail.svg" alt="Email" height="20" /></picture></a>
 </p>
 
 ```bash

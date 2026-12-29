@@ -1,96 +1,65 @@
-<div align="center">
+```bash
+$ whoami
+Ayush Prasad Bin
 
-<a href="https://github.com/ayushbin07">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=32&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&height=50&lines=Ayush+Prasad+Bin" alt="Name" />
-</a>
+$ cat role.txt
+Full-stack developer. TypeScript first.
+B.Tech CSE, Jain University, Bengaluru.
 
-<a href="https://github.com/ayushbin07">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=94A3B8&center=true&vCenter=true&width=560&lines=Building+with+React+%2B+Next.js+%2B+TypeScript;Solving+DSA+in+Java%2C+one+problem+at+a+time;Learning+in+public+%7C+open+to+internships" alt="Typing SVG" />
-</a>
+$ cat focus.txt
+Building web products end to end.
+React + Next.js on the front.
+Node.js APIs and real data behind them.
+Linux on the desk, terminal open.
+```
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:38BDF8,100:1f2937&height=3&width=600&animation=fadeIn" />
+### `$ ls projects/`
 
-</div>
+```text
+cineRoom   room-surround audio for Linux. Laptop front, soundbar rear.
+Samaj      TypeScript web project.
+Vimars     product build in progress.
+```
 
-### About me
+- [cineRoom](https://github.com/ayushbin07/cineRoom)
+- [Samaj](https://github.com/ayushbin07/Samaj)
 
-I'm an early-career software developer studying B.Tech at Jain University, Bengaluru. I build things with React, Next.js and TypeScript, work through Data Structures & Algorithms in Java, and I'm slowly getting into open source. Outside of code I like tinkering with my Linux setup (Hyprland + Quickshell), Figma, and a bit of art and music.
+### `$ cat stack.txt`
 
-I recently completed a Frontend Developer internship at **Kathmandu Metropolitan City**, where I built responsive dashboard interfaces with Next.js, React and Tailwind CSS, and wired them up to REST APIs for data visualization and user management.
+```text
+languages   TypeScript · JavaScript · Java · Python
+frontend    React · Next.js · Tailwind CSS · shadcn/ui
+backend     Node.js · REST APIs · Auth.js · Zod
+data        PostgreSQL · MySQL · Supabase
+tools       Git · Linux · Figma · Notion
+```
 
----
+### `$ cat experience.txt`
 
-### 🛠️ Tech Stack
+```text
+Frontend Developer Intern, Kathmandu Metropolitan City
+Next.js dashboards, Tailwind CSS, REST API data views.
+```
 
-**Languages**
-<br/>
-<img src="https://skillicons.dev/icons?i=java,ts,js,py,php" />
+### `$ cat now.txt`
 
-**Frontend**
-<br/>
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind" />
-<br/>
-<sub>Also working with shadcn/ui · TanStack Query · Zustand · React Hook Form</sub>
+```text
+- TypeScript prep, deepening type-safe full-stack work
+- Learning Rust, one compiled program at a time
+- DSA in Java, pattern by pattern
+- Open source, small real contributions
+```
 
-**Backend & Data**
-<br/>
-<img src="https://skillicons.dev/icons?i=nodejs,postgres,mysql" />
-<br/>
-<sub>Also using Auth.js · JWT · Zod · REST APIs · Supabase</sub>
+### `$ cat contact.txt`
 
-**Tools & Platforms**
-<br/>
-<img src="https://skillicons.dev/icons?i=git,github,linux,figma,notion" />
+```text
+portfolio   https://ayushbin.com.np
+github      https://github.com/ayushbin07
+linkedin    https://www.linkedin.com/in/ayushbin07/
+email       ayushbin.07@gmail.com
+```
 
----
-
-### 📊 GitHub Activity
-
-<div align="center">
-
-
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=ayushbin07&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
-### 🧩 DSA & Competitive Programming
-
-I'm actively working through Data Structures & Algorithms, mostly in **Java**, focused on building pattern recognition rather than chasing a rating.
-
-<div align="center">
-
-[![Codeforces](https://img.shields.io/badge/Codeforces-ayushbin07-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/ayushbin07)
-[![LeetCode](https://img.shields.io/badge/LeetCode-ayushbin__07-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/ayushbin_07/)
-
-</div>
-
----
-
-### 🌱 Currently exploring
-
-- Contributing to open source — Next.js/React/TypeScript, Node.js, and Java projects
-- Deepening my DSA fundamentals in Java
-- AI-assisted developer workflows and automation
-- Linux desktop customization (Hyprland, Quickshell)
-
----
-
-### 📫 Connect with me
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-ayushbin07-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ayushbin07)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-ayushbin07-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ayushbin07/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-ayushbin.com.np-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://ayushbin.com.np)
-[![Email](https://img.shields.io/badge/Email-ayushbin.07%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ayushbin.07@gmail.com)
-
-</div>
-
-<div align="center">
-<img src="https://komarev.com/ghpvc/?username=ayushbin07&label=Profile%20Views&color=38BDF8&style=flat" />
-</div>
+```bash
+$ exit
+# thanks for stopping by
+```
